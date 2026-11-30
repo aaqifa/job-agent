@@ -1,0 +1,38 @@
+name: Job Agent
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-agent
+  cancel-in-progress: false
+
+jobs:
+  check-jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check job boards and send notifications
+        shell: pwsh
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          JOBS_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/jobs.html
+        run: ./job-agent.ps1
+
+      - name: Save which jobs were already sent
+        run: |
+          git config user.name "job-agent"
+          git config user.email "job-agent@users.noreply.github.com"
+          if ! git diff --quiet -- data/seen.txt || [ -n "$(git ls-files --others -- data)" ]; then
+            git add data jobs.html
+            git commit -m "New jobs found"
+            git pull --rebase --quiet
+            git push
+          fi
