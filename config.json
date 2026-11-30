@@ -1,0 +1,31 @@
+{
+    "ntfyTopic":  "",
+    "ntfyServer":  "https://ntfy.sh",
+    "home":  {
+                 "name":  "Aschaffenburg",
+                 "lat":  49.9769,
+                 "lon":  9.1515,
+                 "radiusKm":  50
+             },
+    "baSearchTerms":  [
+                          "Marketing",
+                          "Kommunikation",
+                          "Communications",
+                          "Public Relations",
+                          "Social Media",
+                          "Content",
+                          "Öffentlichkeitsarbeit",
+                          "Brand"
+                      ],
+    "titleMustMatch":  "marketing|kommunikation|communication|\\bpr\\b|public relations|presse|press|content|social media|brand|marke|öffentlichkeitsarbeit|redakt|editor|copywrit|campaign|kampagne|community|newsletter|\\bseo\\b|growth|storytell|volontär|volontariat",
+    "titleExclude":  "senior|\\bsr\\.?\\b|head of|leiter|leitung|director|direktor|\\blead\\b(?!\\s*gen)|teamlead|\\bvp\\b|chief|principal|werkstudent|working student|praktik|\\bintern\\b|internship|aushilfe|minijob|ausbildung|azubi|duales studium|freelance|freiberuf|entwickler|developer|engineer|ingenieur|techniker|elektron|telekommunikation|unified|systeme|informatik|software",
+    "levelBoost":  "junior|trainee|volontär|volontariat|absolvent|graduate|berufseinsteiger|einsteiger|entry|associate",
+    "levelOk":  "assistant|assistenz|referent|specialist|spezialist|coordinator|koordinator",
+    "industryBoost":  "food|lebensmittel|ernährung|nutrition|fmcg|consumer goods|konsumgüter|agri|landwirtschaft|protein|plant-based|pflanzlich|vegan|vegetar|naturkost|\\bbio\\b|getränke|beverage|packaging|verpackung|alternative protein|biotech|life science",
+    "sustainBoost":  "sustainab|nachhaltig|climate|klima|umwelt|environment|circular|regenerat",
+    "pushMinScore":  3,
+    "remoteLocationsOk":  "europe|emea|germany|deutschland|dach|worldwide|anywhere|cet|cest|eu\\b",
+    "firstRunLookbackDays":  14,
+    "keepJobsDays":  30,
+    "maxPushesPerRun":  8
+}
