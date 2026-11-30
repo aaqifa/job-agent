@@ -1,0 +1,1 @@
+2026-11-30 10:49:50  run ok: 858 matches, 858 new, 0 pushed (first run - seeded)
