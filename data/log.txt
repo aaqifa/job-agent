@@ -1,2 +1,3 @@
 2026-11-30 10:49:50  run ok: 858 matches, 858 new, 0 pushed (first run - seeded)
 2026-11-30 10:51:51  run ok: 64 matches, 1 new, 0 pushed
+2026-11-30 23:45:53  run ok: 89 matches, 47 new, 5 pushed
