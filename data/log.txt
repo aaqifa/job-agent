@@ -23,3 +23,8 @@
 2026-12-10 10:46:42  run ok: 145 matches, 50 new, 5 pushed
 2026-12-11 03:56:22  run ok: 88 matches, 55 new, 6 pushed
 2026-12-11 20:37:45  run ok: 144 matches, 69 new, 8 pushed
+2026-12-12 10:44:55  WARN push failed: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-12 10:44:55  WARN push failed: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-12 10:44:55  WARN push failed: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-12 10:44:55  WARN push failed: Response status code does not indicate success: 429 (Too Many Requests).
+2026-12-12 10:44:55  run ok: 82 matches, 13 new, 0 pushed
